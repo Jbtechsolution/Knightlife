@@ -5,7 +5,7 @@ x-tvg-url="https://tvpass.org/epg.xml"
 
 
 
-#EXTINF:-1 tvg-id="NBC6" tvg-logo="https://media.nbcmiami.com/2024/08/Roku_Channel_Tile_2000x3000_SouthFlorida.png?resize=1200%2C675&quality=85&strip=all" group-title="Classic TV Shows",NBC6
+#EXTINF:-1 tvg-id="NBC6" tvg-logo="https://media.nbcmiami.com/2024/08/WTVJ_station_logo_dark.png?fit=322%2C58&quality=85&strip=all&w=444&h=80" group-title="Classic TV Shows",NBC6
 
 
 http://170.254.17.2:80/NBC/index.m3u8
